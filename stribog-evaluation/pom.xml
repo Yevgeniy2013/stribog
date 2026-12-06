@@ -18,4 +18,12 @@
 
     <name>Stribog evaluation</name>
 
+    <dependencies>
+        <dependency>
+            <groupId>org.stribog</groupId>
+            <artifactId>stribog-tokenizer</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
 </project>
