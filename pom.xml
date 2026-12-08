@@ -23,6 +23,7 @@
         <module>stribog-inference</module>
         <module>stribog-evaluation</module>
         <module>stribog-cli</module>
+        <module>stribog-dataset</module>
     </modules>
 
     <properties>
