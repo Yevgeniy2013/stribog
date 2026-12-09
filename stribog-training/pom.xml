@@ -17,5 +17,13 @@
     <packaging>jar</packaging>
 
     <name>Stribog training</name>
+    <dependencies>
+        <dependency>
+            <groupId>org.stribog</groupId>
+            <artifactId>stribog-dataset</artifactId>
+            <version>0.1.0-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
 
 </project>
